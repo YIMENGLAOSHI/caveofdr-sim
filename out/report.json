@@ -1,0 +1,23 @@
+{
+  "j1_err_m": 2.041650882713767e-15,
+  "j1_pass": true,
+  "j2_err_pct": 0.0,
+  "j2_pass": true,
+  "j3_ratio": 957893.5,
+  "j3_pass": true,
+  "j3_negcontrol_diff_m": 0.0,
+  "j3_negcontrol_pass": true,
+  "j4_errs": [
+    2.041650882713767e-15,
+    7.437742246709491e-09,
+    7.437739412649605e-08,
+    7.437708999549928e-07
+  ],
+  "j4_pass": true,
+  "verdict": {
+    "J1": "PASS",
+    "J2": "PASS",
+    "J3": "PASS",
+    "J4": "PASS"
+  }
+}
