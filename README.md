@@ -1,5 +1,9 @@
 # caveofdr-sim — OFDR 形状传感全链仿真（garden-feasibility 02 号执行线）
 
+> [!NOTE]
+> **📌 仓库状态** · 🟢 活跃 · `Python` · 最近推送 2026-12-24 · 提交历史见 [commits](https://github.com/YIMENGLAOSHI/caveofdr-sim/commits/main) · **research-os 方法与执行线**
+> 🏠 [账户主页](https://github.com/YIMENGLAOSHI) ｜ 🗂 [全目录 garden-index](https://github.com/YIMENGLAOSHI/garden-index) ｜ 📜 [运营登记 garden-registry](https://github.com/YIMENGLAOSHI/garden-registry)
+
 四芯应变 → κ/φ 反演 → 精确螺旋积分 → 3D 形状重建的零硬件全链。
 零第三方依赖（Python 3.8+），判据冻结于代码。
 
